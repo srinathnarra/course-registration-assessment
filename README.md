@@ -20,4 +20,7 @@ mvn test
 - Invalid and repeated drops do not change enrollment state.
 - Public state-changing operations are synchronized to protect the in-memory offering from concurrent updates.
 
-See [DESIGN.md](DESIGN.md) for design decisions and [AI-USE.md](AI-USE.md) for the AI assistance record and verification notes.
+## Documentation
+- [Application flow diagrams](docs/application-flow.md) – enrollment, dropping, FIFO promotion, and the ineligible-learner policy.
+- [Design specification](DESIGN.md) – service boundary, invariants, concurrency, and tradeoffs.
+- [AI usage record](AI-USE.md) – prompts, decisions, and verification notes.
